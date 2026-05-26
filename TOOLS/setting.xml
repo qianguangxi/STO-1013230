@@ -1,0 +1,54 @@
+﻿<info>
+  <version>1.2.47</version>
+  <build>2024/8/20 19:02:12</build>
+  <setting>
+    <hs_firmware>
+      <hsfilename>E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V0.0.0.1b1.bin</hsfilename>
+      <hsaddress />
+    </hs_firmware>
+    <mode>0</mode>
+    <flash_opt>
+      <flashIO>0</flashIO>
+      <flashPin>1</flashPin>
+      <fwidx>0</fwidx>
+      <offset />
+    </flash_opt>
+    <uart_opt>
+      <port>0</port>
+      <baudrate>1000000</baudrate>
+      <parity>0</parity>
+      <flowctrl>0</flowctrl>
+    </uart_opt>
+    <download_setting>
+      <ultradownload_mode>0</ultradownload_mode>
+      <connect_timeout_idx>1</connect_timeout_idx>
+      <interval_idx>1</interval_idx>
+    </download_setting>
+    <erase_opt>
+      <eraseoffset />
+      <eraselength />
+      <erasemode>1</erasemode>
+    </erase_opt>
+    <keep_sys_data>True</keep_sys_data>
+    <verify>True</verify>
+    <erase>True</erase>
+    <flash>False</flash>
+    <customize>
+      <serialtimeout>10000</serialtimeout>
+      <normalbaud>115200</normalbaud>
+    </customize>
+    <encrypt_tool>
+      <ipaddress />
+      <port />
+      <CApath />
+      <IsGivenKeys>True</IsGivenKeys>
+      <IsSSLAuthen>False</IsSSLAuthen>
+      <EncKey>000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E5F</EncKey>
+      <HashKey>000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E5F</HashKey>
+      <IsProgram>False</IsProgram>
+      <PartOffset>0x110000</PartOffset>
+      <BootOffset>0x111000</BootOffset>
+      <BootLength>0x8000</BootLength>
+    </encrypt_tool>
+  </setting>
+</info>

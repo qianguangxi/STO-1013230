@@ -1,0 +1,4 @@
+[2026-03-20 12:01:08] [INFO][MainThread] ============================================================
+[2026-03-20 12:01:08] [INFO][MainThread] [初始化烧录配置]
+[2026-03-20 12:01:08] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-20 12:01:17] [ERROR][MainThread] [配置初始化失败] Command '['E:\\A-工作\\A-软件一组开发工作\\8720C烧录软件\\STO-1013230_dev\\TOOLS\\AmebaZII_PGTool_v1.2.47.exe', '-add', 'device', 'COM13']' timed out after 5 seconds

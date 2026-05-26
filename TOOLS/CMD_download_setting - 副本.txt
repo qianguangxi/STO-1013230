@@ -1,0 +1,38 @@
+#Image File Path#
+flash_is_mp(close_rom_log_by_atsc).bin
+#Mode selection#
+0
+#Flash IO selection#
+0
+#Flash offset#
+0x00000000
+#Image File Length#
+523908
+#Flash Erase Mode#
+0
+#Flash sector erase offset#
+0x00001000
+#Flash sector erase offset Length#
+0x1000
+#Flash Pin#
+1
+#Baudrate#
+1000000
+#Hash Verify#
+1
+#Chip Erase#
+1
+#Keep System Data#
+0
+#Flash Status#
+0x00000000
+#Connect Timeout#
+3
+#Interval#
+2
+#Ultra Download Mode#
+4
+#Flash Check#
+0
+#Port Name#
+COM9

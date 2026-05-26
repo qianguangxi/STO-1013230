@@ -1,0 +1,46 @@
+================================================================================
+模块EFUSE数据记录
+================================================================================
+批次号: yu
+产品型号: EWN-8720CFN1BC-YB-0001-TM
+固件版本号: SFW-1013240 V1.0.0
+WiFi MAC: A871161071D1
+BT MAC: A871161071D2
+记录时间: 2026-03-13 17:00:33
+================================================================================
+
+EFUSE数据 (32行 x 16字节):
+--------------------------------------------------------------------------------
+0x000    FF FF 10 87 FF FF 56 78     FF FF FF FF FF FF FF FF
+0x010    FF FF FF FF FF FF FF FF     20 00 10 00 FF FF FF FF
+0x020    64 64 64 64 64 64 62 61     60 60 5F 02 FF FF FF FF
+0x030    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x040    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x050    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x060    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x070    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x080    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x090    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x0A0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x0B0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x0C0    FF FF FF FF FF FF FF FF     48 40 19 00 00 00 00 FF
+0x0D0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x0E0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x0F0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x100    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x110    FF FF FF FF FF FF FF FF     FF FF A8 71 16 10 71 D1
+0x120    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x130    FF 01 FF FF 00 FF FF FF     FF FF FF FF FF FF FF FF
+0x140    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x150    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x160    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x170    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x180    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x190    A8 71 16 10 71 D2 08 FF     FF FF FF FF 2A FF FF FF
+0x1A0    19 FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x1B0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x1C0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x1D0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x1E0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+0x1F0    FF FF FF FF FF FF FF FF     FF FF FF FF FF FF FF FF
+--------------------------------------------------------------------------------

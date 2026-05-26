@@ -1,0 +1,38 @@
+#Image File Path#
+e:\a-工作\a-软件一组开发工作\8720c烧录软件\sto-1013230_dev\firmware\wfble.dtu.module-x09-v23.1.1.3-106.bin
+#Mode selection#
+0
+#Flash IO selection#
+0
+#Flash offset#
+0x00000000
+#Image File Length#
+734212
+#Flash Erase Mode#
+None
+#Flash sector erase offset#
+None
+#Flash sector erase offset Length#
+None
+#Flash Pin#
+1
+#Baudrate#
+2000000
+#Hash Verify#
+1
+#Chip Erase#
+1
+#Keep System Data#
+0
+#Flash Status#
+0x00000000
+#Connect Timeout#
+2
+#Interval#
+2
+#Ultra Download Mode#
+0
+#Flash Check#
+0
+#Port Name#
+COM13

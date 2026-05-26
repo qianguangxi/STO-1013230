@@ -1,0 +1,1127 @@
+[2026-03-18 10:01:30] [INFO][MainThread] ============================================================
+[2026-03-18 10:01:30] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:01:30] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:01:32] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-18 10:01:33] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:01:34] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:01:35] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:01:35] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:01:36] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:01:37] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:01:37] [INFO][MainThread] ============================================================
+[2026-03-18 10:01:47] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:01:47] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:01:48] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:01:48] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:01:48] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:01:49] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:01:49] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:01:50] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:01:50] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:01:51] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:01:52] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:01:53] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:01:54] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:01:55] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:01:56] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:01:57] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:01:58] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:01:59] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:02:00] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:02:01] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:02:02] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:02:03] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:02:04] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:02:04] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:02:04] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:02:04] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:02:05] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:02:06] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:02:07] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:02:07] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:02:07] [INFO][Thread-15] ============================================================
+[2026-03-18 10:02:07] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 10:05:15] [INFO][MainThread] ============================================================
+[2026-03-18 10:05:16] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:05:16] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:05:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 10:05:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:05:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:05:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:05:19] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:05:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:05:20] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:05:20] [INFO][MainThread] ============================================================
+[2026-03-18 10:05:29] [INFO][Thread-15] ================应用固件烧录模式-开始校验 ===============
+[2026-03-18 10:05:29] [INFO][Thread-15] 开始应用固件烧录预校验...
+[2026-03-18 10:05:29] [INFO][Thread-15] 切换波特率到 115200...
+[2026-03-18 10:05:29] [INFO][Thread-15] 发送关闭日志命令...
+[2026-03-18 10:05:29] [INFO][Thread-15] 发送关闭日志命令 ATOL...
+[2026-03-18 10:05:29] [DEBUG][Thread-15] 发送命令: ATOL
+[2026-03-18 10:05:29] [INFO][Thread-15] 版本号原始字符串：ATOL
+[ATOL]: _AT_OFF_ROM_LOG_
+Boot debugging message is disabled!
+
+[MEM] After do cmd, available heap 266448
+
+
+# ATFV
+[ATFV]: _AT_FIRMWARE_VERSION_
+Firmware Version:SFW-1013240 V1.0.0
+
+
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:05:30] [INFO][Thread-15] WiFi MAC原始字符串：iwpriv config_get rmap,11a,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x06 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:05:30] [DEBUG][Thread-15] 解析到WiFi MAC地址：02AABB000906
+[2026-03-18 10:05:30] [INFO][Thread-15] BT MAC原始字符串：iwpriv config_get rmap,190,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x06 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:05:30] [DEBUG][Thread-15] 解析到BT MAC地址：02AABB000906
+[2026-03-18 10:05:30] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_FAIL.csv
+[2026-03-18 10:06:07] [INFO][MainThread] ============================================================
+[2026-03-18 10:06:07] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:06:07] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:06:07] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 10:06:08] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:06:09] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:06:09] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:06:10] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:06:11] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:06:11] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:06:11] [INFO][MainThread] ============================================================
+[2026-03-18 10:06:15] [INFO][Thread-15] ================应用固件烧录模式-开始校验 ===============
+[2026-03-18 10:06:15] [INFO][Thread-15] 开始应用固件烧录预校验...
+[2026-03-18 10:06:15] [INFO][Thread-15] 切换波特率到 115200...
+[2026-03-18 10:06:15] [INFO][Thread-15] 发送关闭日志命令...
+[2026-03-18 10:06:15] [INFO][Thread-15] 发送关闭日志命令 ATOL...
+[2026-03-18 10:06:15] [DEBUG][Thread-15] 发送命令: ATOL
+[2026-03-18 10:06:16] [INFO][Thread-15] 版本号原始字符串：ATOL
+[ATOL]: _AT_OFF_ROM_LOG_
+Boot debugging message is disabled!
+
+[MEM] After do cmd, available heap 266448
+
+
+# ATFV
+[ATFV]: _AT_FIRMWARE_VERSION_
+Firmware Version:SFW-1013240 V1.0.0
+
+
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:06:16] [INFO][Thread-15] WiFi MAC原始字符串：iwpriv config_get rmap,11a,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x06 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:06:16] [DEBUG][Thread-15] 解析到WiFi MAC地址：02AABB000906
+[2026-03-18 10:06:16] [INFO][Thread-15] BT MAC原始字符串：iwpriv config_get rmap,190,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x07 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:06:16] [DEBUG][Thread-15] 解析到BT MAC地址：02AABB000907
+[2026-03-18 10:06:17] [INFO][Thread-15] 接收到原始efuse数据iwpriv config_get realmap
+
+Private Message: 
+0x000	FF FF 10 87 FF FF 56 78 	FF FF FF FF FF FF FF FF 
+0x010	FF FF FF FF FF FF FF FF 	20 00 10 00 FF FF FF FF 
+0x020	64 64 64 64 64 64 62 61 	60 60 5F 02 FF FF FF FF 
+0x030	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x040	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x050	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x060	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x070	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x080	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x090	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0a0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0b0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0c0	FF FF FF FF FF FF FF FF 	20 40 19 00 00 00 00 FF 
+0x0d0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0e0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0f0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x100	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x110	FF FF FF FF FF FF FF FF 	FF FF 02 AA BB 00 09 06 
+0x120	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x130	FF 01 FF FF 00 FF FF FF 	FF FF FF FF FF FF FF FF 
+0x140	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x150	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x160	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x170	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x180	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x190	02 AA BB 00 09 07 08 FF 	FF FF FF FF 2A FF FF FF 
+0x1a0	19 FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1b0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1c0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1d0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1e0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1f0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:06:17] [INFO][Thread-15] 读取到efuse数据（1024 字节）
+[2026-03-18 10:06:17] [INFO][Thread-15] 读取MAP文件成功: 32 行
+[2026-03-18 10:06:17] [INFO][Thread-15] 解析efuse数据成功: 32 行
+[2026-03-18 10:06:17] [INFO][Thread-15] efuse校验通过
+[2026-03-18 10:06:17] [INFO][Thread-15] 解析efuse数据成功: 32 行
+[2026-03-18 10:06:17] [INFO][Thread-15] EFUSE数据已保存到: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\MODULE_LOG\yu123444\02AABB000906_02AABB000907_20260318_100617.log
+[2026-03-18 10:06:17] [INFO][Thread-15] EFUSE数据已保存到MODULE_LOG
+[2026-03-18 10:06:17] [INFO][Thread-15] ============== 校验通过，开始烧录 ==============
+[2026-03-18 10:06:17] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:06:17] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:06:18] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:06:18] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:06:18] [DEBUG][Thread-15] [工具输出] Err: Select Download Mode
+[2026-03-18 10:06:18] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-18 10:06:18] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-18 10:06:20] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:06:21] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:06:21] [ERROR][Thread-15] [烧录失败] Err: Select Download Mode
+[2026-03-18 10:06:21] [ERROR][Thread-15] ============================================================
+[2026-03-18 10:06:21] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-18 10:06:21] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:06:21] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:06:21] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:06:22] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:06:22] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:06:22] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:06:22] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:06:23] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:06:23] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:06:25] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:06:26] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:06:27] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:06:28] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:06:29] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:06:30] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:06:31] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:06:32] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:06:33] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:06:34] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:06:35] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:06:36] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:06:37] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:06:38] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:06:39] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:06:39] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:06:39] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:06:39] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:06:39] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:06:40] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:06:40] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:06:41] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:06:42] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:06:42] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:06:42] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:06:42] [INFO][Thread-15] ============================================================
+[2026-03-18 10:06:42] [INFO][Thread-15] ============== 重试烧录成功 ==============
+[2026-03-18 10:06:42] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 10:22:22] [INFO][MainThread] ============================================================
+[2026-03-18 10:22:22] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:22:22] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:22:23] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-18 10:22:24] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:22:24] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:22:25] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:22:26] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:22:27] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:22:28] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:22:28] [INFO][MainThread] ============================================================
+[2026-03-18 10:22:35] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:22:35] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:22:35] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:22:36] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:22:36] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:22:36] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:22:36] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:22:38] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:22:38] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:22:39] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:22:40] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:22:41] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:22:42] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:22:43] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:22:44] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:22:45] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:22:46] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:22:47] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:22:48] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:22:49] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:22:50] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:22:51] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:22:52] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:22:52] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:22:53] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:22:54] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:22:54] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:22:54] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:22:54] [INFO][Thread-15] ============================================================
+[2026-03-18 10:22:54] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 10:26:13] [INFO][MainThread] ============================================================
+[2026-03-18 10:26:13] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:26:13] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:26:14] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-18 10:26:15] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:26:16] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:26:16] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:26:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:26:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:26:18] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:26:18] [INFO][MainThread] ============================================================
+[2026-03-18 10:26:24] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:26:24] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:26:24] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:26:25] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:26:25] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:26:25] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:26:25] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:26:26] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:26:26] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:26:28] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:26:29] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:26:30] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:26:31] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:26:32] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:26:33] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:26:34] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:26:35] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:26:36] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:26:37] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:26:38] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:26:39] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:26:40] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:26:40] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:26:40] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:26:40] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:26:40] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:26:41] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:26:41] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:26:42] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:26:43] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:26:43] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:26:43] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:26:43] [INFO][Thread-15] ============================================================
+[2026-03-18 10:26:43] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 10:27:48] [INFO][MainThread] ============================================================
+[2026-03-18 10:27:48] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:27:48] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:27:49] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-18 10:27:50] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:27:50] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:27:51] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:27:52] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:27:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:27:54] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:27:54] [INFO][MainThread] ============================================================
+[2026-03-18 10:27:58] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:27:58] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:27:59] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:27:59] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:27:59] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:27:59] [DEBUG][Thread-15] [工具输出] Get Flash Pin failed
+[2026-03-18 10:27:59] [DEBUG][Thread-15] [工具输出] Use flash pin users set: 1
+[2026-03-18 10:28:01] [DEBUG][Thread-15] [工具输出] PING:操作已超时。
+[2026-03-18 10:28:01] [DEBUG][Thread-15] [工具输出] [ping] try 1 times
+[2026-03-18 10:28:01] [DEBUG][Thread-15] [工具输出] PING: fail
+[2026-03-18 10:28:01] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-18 10:28:01] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-18 10:28:03] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:28:04] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:28:04] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-18 10:28:04] [ERROR][Thread-15] ============================================================
+[2026-03-18 10:28:04] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-18 10:28:04] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:28:04] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:28:05] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:28:05] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:28:05] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:28:06] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:28:06] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:28:07] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:28:07] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:28:08] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:28:08] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:28:08] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:28:08] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:28:09] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:28:10] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:28:11] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:28:12] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:28:13] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:28:14] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:28:15] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:28:16] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:28:17] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:28:18] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:28:19] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:28:20] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:28:21] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:28:21] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:28:21] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:28:22] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:28:23] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:28:23] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:28:23] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:28:23] [INFO][Thread-15] ============================================================
+[2026-03-18 10:28:23] [INFO][Thread-15] ============== 重试烧录成功 ==============
+[2026-03-18 10:28:23] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 10:34:50] [INFO][MainThread] ============================================================
+[2026-03-18 10:34:50] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 10:34:50] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 10:34:51] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 10:34:52] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 10:34:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 10:34:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 10:34:54] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 10:34:55] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 10:34:56] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 10:34:56] [INFO][MainThread] ============================================================
+[2026-03-18 10:35:12] [INFO][Thread-15] ================应用固件烧录模式-开始校验 ===============
+[2026-03-18 10:35:12] [INFO][Thread-15] 开始应用固件烧录预校验...
+[2026-03-18 10:35:12] [INFO][Thread-15] 切换波特率到 115200...
+[2026-03-18 10:35:12] [INFO][Thread-15] 发送关闭日志命令...
+[2026-03-18 10:35:12] [INFO][Thread-15] 发送关闭日志命令 ATOL...
+[2026-03-18 10:35:12] [DEBUG][Thread-15] 发送命令: ATOL
+[2026-03-18 10:35:13] [INFO][Thread-15] 版本号原始字符串：ATOL
+[ATOL]: _AT_OFF_ROM_LOG_
+Boot debugging message is disabled!
+
+[MEM] After do cmd, available heap 266448
+
+
+# ATFV
+[ATFV]: _AT_FIRMWARE_VERSION_
+Firmware Version:SFW-1013240 V1.0.0
+
+
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:35:13] [INFO][Thread-15] WiFi MAC原始字符串：iwpriv config_get rmap,11a,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x08 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:35:13] [DEBUG][Thread-15] 解析到WiFi MAC地址：02AABB000908
+[2026-03-18 10:35:13] [INFO][Thread-15] BT MAC原始字符串：iwpriv config_get rmap,190,6
+
+Private Message: 0x02 0xAA 0xBB 0x00 0x09 0x09 
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:35:13] [DEBUG][Thread-15] 解析到BT MAC地址：02AABB000909
+[2026-03-18 10:35:14] [INFO][Thread-15] 接收到原始efuse数据iwpriv config_get realmap
+
+Private Message: 
+0x000	FF FF 10 87 FF FF 56 78 	FF FF FF FF FF FF FF FF 
+0x010	FF FF FF FF FF FF FF FF 	20 00 10 00 FF FF FF FF 
+0x020	64 64 64 64 64 64 62 61 	60 60 5F 02 FF FF FF FF 
+0x030	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x040	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x050	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x060	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x070	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x080	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x090	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0a0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0b0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0c0	FF FF FF FF FF FF FF FF 	20 40 19 00 00 00 00 FF 
+0x0d0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0e0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x0f0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x100	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x110	FF FF FF FF FF FF FF FF 	FF FF 02 AA BB 00 09 08 
+0x120	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x130	FF 01 FF FF 00 FF FF FF 	FF FF FF FF FF FF FF FF 
+0x140	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x150	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x160	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x170	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x180	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x190	02 AA BB 00 09 09 08 FF 	FF FF FF FF 2A FF FF FF 
+0x1a0	19 FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1b0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1c0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1d0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1e0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+0x1f0	FF FF FF FF FF FF FF FF 	FF FF FF FF FF FF FF FF 
+
+[MEM] After do cmd, available heap 266448
+
+
+# 
+[2026-03-18 10:35:14] [INFO][Thread-15] 读取到efuse数据（1024 字节）
+[2026-03-18 10:35:14] [INFO][Thread-15] 读取MAP文件成功: 32 行
+[2026-03-18 10:35:14] [INFO][Thread-15] 解析efuse数据成功: 32 行
+[2026-03-18 10:35:14] [INFO][Thread-15] efuse校验通过
+[2026-03-18 10:35:14] [INFO][Thread-15] 解析efuse数据成功: 32 行
+[2026-03-18 10:35:14] [INFO][Thread-15] EFUSE数据已保存到: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\MODULE_LOG\yu123444\02AABB000908_02AABB000909_20260318_103514.log
+[2026-03-18 10:35:14] [INFO][Thread-15] EFUSE数据已保存到MODULE_LOG
+[2026-03-18 10:35:14] [INFO][Thread-15] ============== 校验通过，开始烧录 ==============
+[2026-03-18 10:35:14] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:35:14] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:35:15] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:35:15] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:35:16] [DEBUG][Thread-15] [工具输出] Err: Select Download Mode
+[2026-03-18 10:35:16] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-18 10:35:16] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-18 10:35:18] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:35:18] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:35:18] [ERROR][Thread-15] [烧录失败] Err: Select Download Mode
+[2026-03-18 10:35:18] [ERROR][Thread-15] ============================================================
+[2026-03-18 10:35:18] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-18 10:35:19] [INFO][Thread-15] [开始烧录]
+[2026-03-18 10:35:19] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 10:35:19] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 10:35:19] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 10:35:19] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 10:35:20] [DEBUG][Thread-15] [工具输出] Hash Verify enabled
+[2026-03-18 10:35:20] [DEBUG][Thread-15] [工具输出] Flash Erase enabled
+[2026-03-18 10:35:21] [DEBUG][Thread-15] [工具输出] PG: start
+[2026-03-18 10:35:21] [DEBUG][Thread-15] [工具输出] Downloading --- %0
+[2026-03-18 10:35:22] [DEBUG][Thread-15] [工具输出] Downloading --- %1
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %2
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %3
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %4
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %5
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %6
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %7
+[2026-03-18 10:35:23] [DEBUG][Thread-15] [工具输出] Downloading --- %8
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %9
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %10
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %11
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %12
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %13
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %14
+[2026-03-18 10:35:24] [DEBUG][Thread-15] [工具输出] Downloading --- %15
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %16
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %17
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %18
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %19
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %20
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %21
+[2026-03-18 10:35:25] [DEBUG][Thread-15] [工具输出] Downloading --- %22
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %23
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %24
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %25
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %26
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %27
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %28
+[2026-03-18 10:35:26] [DEBUG][Thread-15] [工具输出] Downloading --- %29
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %30
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %31
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %32
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %33
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %34
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %35
+[2026-03-18 10:35:27] [DEBUG][Thread-15] [工具输出] Downloading --- %36
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %37
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %38
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %39
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %40
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %41
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %42
+[2026-03-18 10:35:28] [DEBUG][Thread-15] [工具输出] Downloading --- %43
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %44
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %45
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %46
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %47
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %48
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %49
+[2026-03-18 10:35:29] [DEBUG][Thread-15] [工具输出] Downloading --- %50
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %51
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %52
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %53
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %54
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %55
+[2026-03-18 10:35:30] [DEBUG][Thread-15] [工具输出] Downloading --- %56
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %57
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %58
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %59
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %60
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %61
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %62
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %63
+[2026-03-18 10:35:31] [DEBUG][Thread-15] [工具输出] Downloading --- %64
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %65
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %66
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %67
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %68
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %69
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %70
+[2026-03-18 10:35:32] [DEBUG][Thread-15] [工具输出] Downloading --- %71
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %72
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %73
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %74
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %75
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %76
+[2026-03-18 10:35:33] [DEBUG][Thread-15] [工具输出] Downloading --- %77
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %78
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %79
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %80
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %81
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %82
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %83
+[2026-03-18 10:35:34] [DEBUG][Thread-15] [工具输出] Downloading --- %84
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %85
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %86
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %87
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %88
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %89
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %90
+[2026-03-18 10:35:35] [DEBUG][Thread-15] [工具输出] Downloading --- %91
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %92
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %93
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %94
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %95
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %96
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %97
+[2026-03-18 10:35:36] [DEBUG][Thread-15] [工具输出] Downloading --- %98
+[2026-03-18 10:35:37] [DEBUG][Thread-15] [工具输出] Downloading --- %99
+[2026-03-18 10:35:37] [DEBUG][Thread-15] [工具输出] Downloading --- %100
+[2026-03-18 10:35:37] [DEBUG][Thread-15] [工具输出] Hash checking
+[2026-03-18 10:35:37] [DEBUG][Thread-15] [工具输出] Hash verification: Pass
+[2026-03-18 10:35:38] [DEBUG][Thread-15] [工具输出] Success
+[2026-03-18 10:35:39] [DEBUG][Thread-15] [工具输出] WORKER: complete
+[2026-03-18 10:35:40] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 10:35:40] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 10:35:40] [INFO][Thread-15] [烧录成功] 
+[2026-03-18 10:35:40] [INFO][Thread-15] ============================================================
+[2026-03-18 10:35:40] [INFO][Thread-15] ============== 重试烧录成功 ==============
+[2026-03-18 10:35:40] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\yu123444\yu123444_PASS.csv
+[2026-03-18 14:55:30] [INFO][MainThread] ============================================================
+[2026-03-18 14:55:30] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 14:55:30] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 14:55:32] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 14:55:33] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 14:55:33] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 14:55:34] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 14:55:35] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 14:55:35] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 14:55:36] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 14:55:36] [INFO][MainThread] ============================================================
+[2026-03-18 14:55:52] [INFO][MainThread] ============================================================
+[2026-03-18 14:55:52] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 14:55:52] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 14:55:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-18 14:55:54] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 14:55:54] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 14:55:55] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 14:55:55] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 14:55:56] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 14:55:57] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 14:55:57] [INFO][MainThread] ============================================================
+[2026-03-18 15:31:28] [INFO][Thread-15] [开始烧录]
+[2026-03-18 15:31:28] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 15:31:29] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 15:31:29] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 15:31:29] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 15:31:29] [DEBUG][Thread-15] [工具输出] Get Flash Pin failed
+[2026-03-18 15:31:29] [DEBUG][Thread-15] [工具输出] Use flash pin users set: 1
+[2026-03-18 15:31:31] [DEBUG][Thread-15] [工具输出] PING:操作已超时。
+[2026-03-18 15:31:31] [DEBUG][Thread-15] [工具输出] [ping] try 1 times
+[2026-03-18 15:31:31] [DEBUG][Thread-15] [工具输出] PING: fail
+[2026-03-18 15:31:31] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-18 15:31:31] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-18 15:31:33] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 15:31:34] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 15:31:34] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-18 15:31:34] [ERROR][Thread-15] ============================================================
+[2026-03-18 15:31:34] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-18 15:31:34] [INFO][Thread-15] [开始烧录]
+[2026-03-18 15:31:34] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-18 15:31:34] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-18 15:31:35] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-18 15:31:35] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-18 15:31:35] [DEBUG][Thread-15] [工具输出] Get Flash Pin failed
+[2026-03-18 15:31:35] [DEBUG][Thread-15] [工具输出] Use flash pin users set: 1
+[2026-03-18 15:31:37] [DEBUG][Thread-15] [工具输出] PING:操作已超时。
+[2026-03-18 15:31:37] [DEBUG][Thread-15] [工具输出] [ping] try 1 times
+[2026-03-18 15:31:37] [DEBUG][Thread-15] [工具输出] PING: fail
+[2026-03-18 15:31:37] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-18 15:31:37] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-18 15:31:39] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-18 15:31:39] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-18 15:31:39] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-18 15:31:39] [ERROR][Thread-15] ============================================================
+[2026-03-18 15:31:39] [INFO][Thread-15] ============== 重试烧录仍然失败 ==============
+[2026-03-18 15:31:39] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-18 15:56:47] [INFO][MainThread] ============================================================
+[2026-03-18 15:56:47] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 15:56:47] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 15:56:48] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 15:56:49] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 15:56:50] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 15:56:50] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 15:56:51] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 15:56:51] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 15:56:52] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 15:56:52] [INFO][MainThread] ============================================================
+[2026-03-18 15:56:57] [INFO][Thread-15] ================应用固件烧录模式-开始校验 ===============
+[2026-03-18 15:56:57] [INFO][Thread-15] 开始应用固件烧录预校验...
+[2026-03-18 15:56:57] [INFO][Thread-15] 切换波特率到 115200...
+[2026-03-18 15:56:57] [INFO][Thread-15] 发送关闭日志命令...
+[2026-03-18 15:56:57] [INFO][Thread-15] 发送关闭日志命令 ATOL...
+[2026-03-18 15:56:57] [DEBUG][Thread-15] 发送命令: ATOL
+[2026-03-18 15:57:01] [INFO][Thread-15] 版本号原始字符串：
+[2026-03-18 15:57:01] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-18 15:59:16] [INFO][MainThread] ============================================================
+[2026-03-18 15:59:16] [INFO][MainThread] [初始化烧录配置]
+[2026-03-18 15:59:16] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-18 15:59:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\WFBLE.DTU.Module-X09-V23.1.1.3-106.bin
+[2026-03-18 15:59:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-18 15:59:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-18 15:59:19] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-18 15:59:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-18 15:59:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-18 15:59:21] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-18 15:59:21] [INFO][MainThread] ============================================================

@@ -1,0 +1,22 @@
+1. 扫描可用串口
+发送指令：  AmebaZII_PGTool_v1.2.47.exe -scan device
+
+回复： 
+ Found port: COM13
+ Device scan done
+ Available device port:    COM13
+ 
+ 2. 添加设备
+ 发送指令：  AmebaZII_PGTool_v1.2.47.exe -add device COM13
+ 
+ 回复：
+  COM13 setting file E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\COM3_CMD_download_setting.txt created.              
+  Device added: COM13
+  
+  
+  因为这是一个通过夹具来给模块烧录的产品，夹具上自带了串口模块，也就是说只要夹具上电，而且为了方便，这个串口端口号需要人工配置成COM13，这样和我们的软件也能适应，而这个烧录操作是，烧录工具自己与这个串口模块连接，为了不用更换每一个   
+  模块的时候，都需要再连接一次COM13,   
+  
+  
+ 3. 连上设备后，执行一条快速指令
+ 发送指令：AmebaZII_PGTool_v1.2.47.exe -set baudrate 1000000 -set download_mode 1 -set image flash_is_mp(close_rom_log_by_ATSC).bin  -set flash_offset 0x00000000 -set chip_erase 1 -set hash_verify 1 -set flash_pin 1

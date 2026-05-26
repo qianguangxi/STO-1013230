@@ -1,0 +1,492 @@
+[2026-03-19 10:53:42] [INFO][MainThread] ============================================================
+[2026-03-19 10:53:42] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 10:53:42] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 10:53:45] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 10:53:46] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 10:53:47] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 10:53:48] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 10:53:48] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 10:53:49] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 10:53:50] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 10:53:50] [INFO][MainThread] ============================================================
+[2026-03-19 10:54:18] [INFO][MainThread] ============================================================
+[2026-03-19 10:54:18] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 10:54:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 10:54:19] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 10:54:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 10:54:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 10:54:21] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 10:54:22] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 10:54:22] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 10:54:23] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 10:54:23] [INFO][MainThread] ============================================================
+[2026-03-19 10:54:35] [INFO][Thread-15] [开始烧录]
+[2026-03-19 10:54:35] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 10:54:36] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 10:54:38] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 10:54:39] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 10:54:39] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 10:54:39] [ERROR][Thread-15] ============================================================
+[2026-03-19 10:54:39] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 10:54:39] [INFO][Thread-15] [开始烧录]
+[2026-03-19 10:54:39] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 10:54:40] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 10:54:42] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 10:54:42] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 10:54:42] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 10:54:42] [ERROR][Thread-15] ============================================================
+[2026-03-19 10:54:42] [INFO][Thread-15] ============== 重试烧录仍然失败 ==============
+[2026-03-19 10:54:42] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 10:55:13] [INFO][Thread-16] [开始烧录]
+[2026-03-19 10:55:13] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 10:55:13] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 10:55:15] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 10:55:16] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 10:55:16] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 10:55:16] [ERROR][Thread-16] ============================================================
+[2026-03-19 10:55:16] [INFO][Thread-16] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 10:55:16] [INFO][Thread-16] [开始烧录]
+[2026-03-19 10:55:16] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:16] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 10:55:17] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 10:55:17] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:17] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:17] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 10:55:17] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 10:55:19] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 10:55:19] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 10:55:19] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 10:55:19] [ERROR][Thread-16] ============================================================
+[2026-03-19 10:55:19] [INFO][Thread-16] ============== 重试烧录仍然失败 ==============
+[2026-03-19 10:55:19] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 10:55:22] [INFO][MainThread] ============================================================
+[2026-03-19 10:55:22] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 10:55:22] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 10:55:23] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 10:55:24] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 10:55:25] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 10:55:25] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 10:55:26] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 10:55:27] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 10:55:27] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 10:55:27] [INFO][MainThread] ============================================================
+[2026-03-19 10:55:31] [INFO][Thread-15] [开始烧录]
+[2026-03-19 10:55:31] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 10:55:32] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 10:55:34] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 10:55:34] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 10:55:34] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 10:55:34] [ERROR][Thread-15] ============================================================
+[2026-03-19 10:55:34] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 10:55:35] [INFO][Thread-15] [开始烧录]
+[2026-03-19 10:55:35] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 10:55:35] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 10:55:37] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 10:55:38] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 10:55:38] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 10:55:38] [ERROR][Thread-15] ============================================================
+[2026-03-19 10:55:38] [INFO][Thread-15] ============== 重试烧录仍然失败 ==============
+[2026-03-19 10:55:38] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 10:55:42] [INFO][Thread-16] [开始烧录]
+[2026-03-19 10:55:42] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 10:55:43] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 10:55:45] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 10:55:45] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 10:55:45] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 10:55:45] [ERROR][Thread-16] ============================================================
+[2026-03-19 10:55:45] [INFO][Thread-16] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 10:55:46] [INFO][Thread-16] [开始烧录]
+[2026-03-19 10:55:46] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 10:55:46] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 10:55:48] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 10:55:49] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 10:55:49] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 10:55:49] [ERROR][Thread-16] ============================================================
+[2026-03-19 10:55:49] [INFO][Thread-16] ============== 重试烧录仍然失败 ==============
+[2026-03-19 10:55:49] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:01:15] [INFO][MainThread] ============================================================
+[2026-03-19 20:01:15] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 20:01:15] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 20:01:17] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 20:01:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 20:01:18] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 20:01:19] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 20:01:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 20:01:20] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 20:01:21] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 20:01:21] [INFO][MainThread] ============================================================
+[2026-03-19 20:01:55] [INFO][Thread-15] [开始烧录]
+[2026-03-19 20:01:55] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:01:55] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 20:01:56] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 20:01:56] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:01:56] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:01:56] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 20:01:56] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 20:01:58] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 20:01:58] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 20:01:58] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 20:01:58] [ERROR][Thread-15] ============================================================
+[2026-03-19 20:01:58] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:01:58] [INFO][Thread-15] [开始烧录]
+[2026-03-19 20:01:59] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 20:01:59] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 20:02:01] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 20:02:01] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 20:02:01] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 20:02:01] [ERROR][Thread-15] ============================================================
+[2026-03-19 20:02:01] [INFO][Thread-15] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:02:01] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:02:23] [INFO][Thread-16] [开始烧录]
+[2026-03-19 20:02:23] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:02:23] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 20:02:24] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 20:02:24] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:24] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:24] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 20:02:24] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 20:02:26] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 20:02:26] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 20:02:26] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 20:02:26] [ERROR][Thread-16] ============================================================
+[2026-03-19 20:02:26] [INFO][Thread-16] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:02:26] [INFO][Thread-16] [开始烧录]
+[2026-03-19 20:02:26] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 20:02:27] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 20:02:29] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 20:02:29] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 20:02:29] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 20:02:29] [ERROR][Thread-16] ============================================================
+[2026-03-19 20:02:29] [INFO][Thread-16] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:02:29] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:02:42] [INFO][Thread-17] [开始烧录]
+[2026-03-19 20:02:42] [INFO][Thread-17] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] Start   Download
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] Found port: COM13
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] Err: connection_start
+[2026-03-19 20:02:43] [DEBUG][Thread-17] [工具输出] Fail
+[2026-03-19 20:02:45] [DEBUG][Thread-17] [工具输出] End   Download
+[2026-03-19 20:02:45] [INFO][Thread-17] [进程退出] 返回码: 0
+[2026-03-19 20:02:45] [ERROR][Thread-17] [烧录失败] Err: connection_start
+[2026-03-19 20:02:45] [ERROR][Thread-17] ============================================================
+[2026-03-19 20:02:45] [INFO][Thread-17] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:02:46] [INFO][Thread-17] [开始烧录]
+[2026-03-19 20:02:46] [INFO][Thread-17] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] Start   Download
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] Found port: COM13
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] Err: connection_start
+[2026-03-19 20:02:46] [DEBUG][Thread-17] [工具输出] Fail
+[2026-03-19 20:02:48] [DEBUG][Thread-17] [工具输出] End   Download
+[2026-03-19 20:02:48] [INFO][Thread-17] [进程退出] 返回码: 0
+[2026-03-19 20:02:48] [ERROR][Thread-17] [烧录失败] Err: connection_start
+[2026-03-19 20:02:48] [ERROR][Thread-17] ============================================================
+[2026-03-19 20:02:48] [INFO][Thread-17] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:02:48] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:03:22] [INFO][Thread-18] [开始烧录]
+[2026-03-19 20:03:22] [INFO][Thread-18] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] Start   Download
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] Found port: COM13
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] Err: connection_start
+[2026-03-19 20:03:22] [DEBUG][Thread-18] [工具输出] Fail
+[2026-03-19 20:03:24] [DEBUG][Thread-18] [工具输出] End   Download
+[2026-03-19 20:03:24] [INFO][Thread-18] [进程退出] 返回码: 0
+[2026-03-19 20:03:24] [ERROR][Thread-18] [烧录失败] Err: connection_start
+[2026-03-19 20:03:24] [ERROR][Thread-18] ============================================================
+[2026-03-19 20:03:24] [INFO][Thread-18] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:03:25] [INFO][Thread-18] [开始烧录]
+[2026-03-19 20:03:25] [INFO][Thread-18] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] Start   Download
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] Found port: COM13
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] UART Open: 端口“COM13”不存在。
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] Err: connection_start
+[2026-03-19 20:03:25] [DEBUG][Thread-18] [工具输出] Fail
+[2026-03-19 20:03:27] [DEBUG][Thread-18] [工具输出] End   Download
+[2026-03-19 20:03:28] [INFO][Thread-18] [进程退出] 返回码: 0
+[2026-03-19 20:03:28] [ERROR][Thread-18] [烧录失败] Err: connection_start
+[2026-03-19 20:03:28] [ERROR][Thread-18] ============================================================
+[2026-03-19 20:03:28] [INFO][Thread-18] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:03:28] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:33:37] [INFO][MainThread] ============================================================
+[2026-03-19 20:33:37] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 20:33:37] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 20:33:38] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 20:33:39] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 20:33:39] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 20:33:40] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 20:33:41] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 20:33:41] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 20:33:42] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 20:33:42] [INFO][MainThread] ============================================================
+[2026-03-19 20:33:51] [INFO][MainThread] ============================================================
+[2026-03-19 20:33:51] [INFO][MainThread] [初始化烧录配置]
+[2026-03-19 20:33:51] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -add device COM13
+[2026-03-19 20:33:52] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set image E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\FIRMWARE\SFW-1013240EWN-8720CFN1BA生产测试固件V1.0.0.bin
+[2026-03-19 20:33:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set baudrate 2000000
+[2026-03-19 20:33:53] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_offset 0x00000000
+[2026-03-19 20:33:54] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set chip_erase 1
+[2026-03-19 20:33:55] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set hash_verify 1
+[2026-03-19 20:33:55] [DEBUG][MainThread] 配置: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -set flash_pin 1
+[2026-03-19 20:33:56] [INFO][MainThread] [配置初始化完成] CMD_download_setting.txt
+[2026-03-19 20:33:56] [INFO][MainThread] ============================================================
+[2026-03-19 20:34:15] [INFO][Thread-15] [开始烧录]
+[2026-03-19 20:34:15] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:34:15] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 20:34:15] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 20:34:15] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-19 20:34:15] [DEBUG][Thread-15] [工具输出] Get Flash Pin failed
+[2026-03-19 20:34:15] [DEBUG][Thread-15] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:34:18] [DEBUG][Thread-15] [工具输出] PING:操作已超时。
+[2026-03-19 20:34:18] [DEBUG][Thread-15] [工具输出] [ping] try 1 times
+[2026-03-19 20:34:18] [DEBUG][Thread-15] [工具输出] PING: fail
+[2026-03-19 20:34:18] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 20:34:18] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 20:34:20] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 20:34:20] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 20:34:20] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 20:34:20] [ERROR][Thread-15] ============================================================
+[2026-03-19 20:34:20] [INFO][Thread-15] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:34:20] [INFO][Thread-15] [开始烧录]
+[2026-03-19 20:34:20] [INFO][Thread-15] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:34:21] [DEBUG][Thread-15] [工具输出] Start   Download
+[2026-03-19 20:34:21] [DEBUG][Thread-15] [工具输出] Found port: COM13
+[2026-03-19 20:34:21] [DEBUG][Thread-15] [工具输出] Download Mode
+[2026-03-19 20:34:21] [DEBUG][Thread-15] [工具输出] Get Flash Pin failed
+[2026-03-19 20:34:21] [DEBUG][Thread-15] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:34:23] [DEBUG][Thread-15] [工具输出] PING:操作已超时。
+[2026-03-19 20:34:23] [DEBUG][Thread-15] [工具输出] [ping] try 1 times
+[2026-03-19 20:34:23] [DEBUG][Thread-15] [工具输出] PING: fail
+[2026-03-19 20:34:23] [DEBUG][Thread-15] [工具输出] Err: connection_start
+[2026-03-19 20:34:23] [DEBUG][Thread-15] [工具输出] Fail
+[2026-03-19 20:34:25] [DEBUG][Thread-15] [工具输出] End   Download
+[2026-03-19 20:34:26] [INFO][Thread-15] [进程退出] 返回码: 0
+[2026-03-19 20:34:26] [ERROR][Thread-15] [烧录失败] Err: connection_start
+[2026-03-19 20:34:26] [ERROR][Thread-15] ============================================================
+[2026-03-19 20:34:26] [INFO][Thread-15] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:34:26] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:34:38] [INFO][Thread-16] [开始烧录]
+[2026-03-19 20:34:38] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:34:38] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 20:34:39] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 20:34:39] [DEBUG][Thread-16] [工具输出] Download Mode
+[2026-03-19 20:34:39] [DEBUG][Thread-16] [工具输出] Get Flash Pin failed
+[2026-03-19 20:34:39] [DEBUG][Thread-16] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:34:41] [DEBUG][Thread-16] [工具输出] PING:操作已超时。
+[2026-03-19 20:34:41] [DEBUG][Thread-16] [工具输出] [ping] try 1 times
+[2026-03-19 20:34:41] [DEBUG][Thread-16] [工具输出] PING: fail
+[2026-03-19 20:34:41] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 20:34:41] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 20:34:43] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 20:34:43] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 20:34:43] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 20:34:43] [ERROR][Thread-16] ============================================================
+[2026-03-19 20:34:43] [INFO][Thread-16] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:34:44] [INFO][Thread-16] [开始烧录]
+[2026-03-19 20:34:44] [INFO][Thread-16] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:34:44] [DEBUG][Thread-16] [工具输出] Start   Download
+[2026-03-19 20:34:44] [DEBUG][Thread-16] [工具输出] Found port: COM13
+[2026-03-19 20:34:45] [DEBUG][Thread-16] [工具输出] Download Mode
+[2026-03-19 20:34:45] [DEBUG][Thread-16] [工具输出] Get Flash Pin failed
+[2026-03-19 20:34:45] [DEBUG][Thread-16] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:34:47] [DEBUG][Thread-16] [工具输出] PING:操作已超时。
+[2026-03-19 20:34:47] [DEBUG][Thread-16] [工具输出] [ping] try 1 times
+[2026-03-19 20:34:47] [DEBUG][Thread-16] [工具输出] PING: fail
+[2026-03-19 20:34:47] [DEBUG][Thread-16] [工具输出] Err: connection_start
+[2026-03-19 20:34:47] [DEBUG][Thread-16] [工具输出] Fail
+[2026-03-19 20:34:49] [DEBUG][Thread-16] [工具输出] End   Download
+[2026-03-19 20:34:49] [INFO][Thread-16] [进程退出] 返回码: 0
+[2026-03-19 20:34:49] [ERROR][Thread-16] [烧录失败] Err: connection_start
+[2026-03-19 20:34:49] [ERROR][Thread-16] ============================================================
+[2026-03-19 20:34:49] [INFO][Thread-16] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:34:49] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:35:12] [INFO][Thread-17] [开始烧录]
+[2026-03-19 20:35:12] [INFO][Thread-17] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:35:12] [DEBUG][Thread-17] [工具输出] Start   Download
+[2026-03-19 20:35:12] [DEBUG][Thread-17] [工具输出] Found port: COM13
+[2026-03-19 20:35:13] [DEBUG][Thread-17] [工具输出] Download Mode
+[2026-03-19 20:35:13] [DEBUG][Thread-17] [工具输出] Get Flash Pin failed
+[2026-03-19 20:35:13] [DEBUG][Thread-17] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:35:15] [DEBUG][Thread-17] [工具输出] PING:ping command not match
+[2026-03-19 20:35:15] [DEBUG][Thread-17] [工具输出] [ping] try 1 times
+[2026-03-19 20:35:15] [DEBUG][Thread-17] [工具输出] PING: fail
+[2026-03-19 20:35:15] [DEBUG][Thread-17] [工具输出] Err: connection_start
+[2026-03-19 20:35:15] [DEBUG][Thread-17] [工具输出] Fail
+[2026-03-19 20:35:17] [DEBUG][Thread-17] [工具输出] End   Download
+[2026-03-19 20:35:17] [INFO][Thread-17] [进程退出] 返回码: 0
+[2026-03-19 20:35:17] [ERROR][Thread-17] [烧录失败] Err: connection_start
+[2026-03-19 20:35:17] [ERROR][Thread-17] ============================================================
+[2026-03-19 20:35:17] [INFO][Thread-17] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:35:18] [INFO][Thread-17] [开始烧录]
+[2026-03-19 20:35:18] [INFO][Thread-17] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:35:18] [DEBUG][Thread-17] [工具输出] Start   Download
+[2026-03-19 20:35:18] [DEBUG][Thread-17] [工具输出] Found port: COM13
+[2026-03-19 20:35:19] [DEBUG][Thread-17] [工具输出] Download Mode
+[2026-03-19 20:35:19] [DEBUG][Thread-17] [工具输出] Get Flash Pin failed
+[2026-03-19 20:35:19] [DEBUG][Thread-17] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:35:21] [DEBUG][Thread-17] [工具输出] PING:ping command not match
+[2026-03-19 20:35:21] [DEBUG][Thread-17] [工具输出] [ping] try 1 times
+[2026-03-19 20:35:21] [DEBUG][Thread-17] [工具输出] PING: fail
+[2026-03-19 20:35:21] [DEBUG][Thread-17] [工具输出] Err: connection_start
+[2026-03-19 20:35:21] [DEBUG][Thread-17] [工具输出] Fail
+[2026-03-19 20:35:23] [DEBUG][Thread-17] [工具输出] End   Download
+[2026-03-19 20:35:23] [INFO][Thread-17] [进程退出] 返回码: 0
+[2026-03-19 20:35:23] [ERROR][Thread-17] [烧录失败] Err: connection_start
+[2026-03-19 20:35:23] [ERROR][Thread-17] ============================================================
+[2026-03-19 20:35:23] [INFO][Thread-17] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:35:23] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:35:35] [INFO][Thread-18] [开始烧录]
+[2026-03-19 20:35:35] [INFO][Thread-18] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:35:35] [DEBUG][Thread-18] [工具输出] Start   Download
+[2026-03-19 20:35:36] [DEBUG][Thread-18] [工具输出] Found port: COM13
+[2026-03-19 20:35:36] [DEBUG][Thread-18] [工具输出] Download Mode
+[2026-03-19 20:35:36] [DEBUG][Thread-18] [工具输出] Get Flash Pin failed
+[2026-03-19 20:35:36] [DEBUG][Thread-18] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:35:38] [DEBUG][Thread-18] [工具输出] PING:操作已超时。
+[2026-03-19 20:35:38] [DEBUG][Thread-18] [工具输出] [ping] try 1 times
+[2026-03-19 20:35:38] [DEBUG][Thread-18] [工具输出] PING: fail
+[2026-03-19 20:35:38] [DEBUG][Thread-18] [工具输出] Err: connection_start
+[2026-03-19 20:35:38] [DEBUG][Thread-18] [工具输出] Fail
+[2026-03-19 20:35:40] [DEBUG][Thread-18] [工具输出] End   Download
+[2026-03-19 20:35:40] [INFO][Thread-18] [进程退出] 返回码: 0
+[2026-03-19 20:35:40] [ERROR][Thread-18] [烧录失败] Err: connection_start
+[2026-03-19 20:35:40] [ERROR][Thread-18] ============================================================
+[2026-03-19 20:35:40] [INFO][Thread-18] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:35:41] [INFO][Thread-18] [开始烧录]
+[2026-03-19 20:35:41] [INFO][Thread-18] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:35:41] [DEBUG][Thread-18] [工具输出] Start   Download
+[2026-03-19 20:35:41] [DEBUG][Thread-18] [工具输出] Found port: COM13
+[2026-03-19 20:35:41] [DEBUG][Thread-18] [工具输出] Download Mode
+[2026-03-19 20:35:41] [DEBUG][Thread-18] [工具输出] Get Flash Pin failed
+[2026-03-19 20:35:41] [DEBUG][Thread-18] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:35:43] [DEBUG][Thread-18] [工具输出] PING:操作已超时。
+[2026-03-19 20:35:43] [DEBUG][Thread-18] [工具输出] [ping] try 1 times
+[2026-03-19 20:35:43] [DEBUG][Thread-18] [工具输出] PING: fail
+[2026-03-19 20:35:43] [DEBUG][Thread-18] [工具输出] Err: connection_start
+[2026-03-19 20:35:43] [DEBUG][Thread-18] [工具输出] Fail
+[2026-03-19 20:35:46] [DEBUG][Thread-18] [工具输出] End   Download
+[2026-03-19 20:35:46] [INFO][Thread-18] [进程退出] 返回码: 0
+[2026-03-19 20:35:46] [ERROR][Thread-18] [烧录失败] Err: connection_start
+[2026-03-19 20:35:46] [ERROR][Thread-18] ============================================================
+[2026-03-19 20:35:46] [INFO][Thread-18] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:35:46] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:35:55] [INFO][Thread-19] [开始烧录]
+[2026-03-19 20:35:55] [INFO][Thread-19] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:35:55] [DEBUG][Thread-19] [工具输出] Start   Download
+[2026-03-19 20:35:55] [DEBUG][Thread-19] [工具输出] Found port: COM13
+[2026-03-19 20:35:56] [DEBUG][Thread-19] [工具输出] Download Mode
+[2026-03-19 20:35:56] [DEBUG][Thread-19] [工具输出] Get Flash Pin failed
+[2026-03-19 20:35:56] [DEBUG][Thread-19] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:35:58] [DEBUG][Thread-19] [工具输出] PING:操作已超时。
+[2026-03-19 20:35:58] [DEBUG][Thread-19] [工具输出] [ping] try 1 times
+[2026-03-19 20:35:58] [DEBUG][Thread-19] [工具输出] PING: fail
+[2026-03-19 20:35:58] [DEBUG][Thread-19] [工具输出] Err: connection_start
+[2026-03-19 20:35:58] [DEBUG][Thread-19] [工具输出] Fail
+[2026-03-19 20:36:00] [DEBUG][Thread-19] [工具输出] End   Download
+[2026-03-19 20:36:00] [INFO][Thread-19] [进程退出] 返回码: 0
+[2026-03-19 20:36:00] [ERROR][Thread-19] [烧录失败] Err: connection_start
+[2026-03-19 20:36:00] [ERROR][Thread-19] ============================================================
+[2026-03-19 20:36:00] [INFO][Thread-19] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:36:01] [INFO][Thread-19] [开始烧录]
+[2026-03-19 20:36:01] [INFO][Thread-19] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:36:01] [DEBUG][Thread-19] [工具输出] Start   Download
+[2026-03-19 20:36:01] [DEBUG][Thread-19] [工具输出] Found port: COM13
+[2026-03-19 20:36:01] [DEBUG][Thread-19] [工具输出] Download Mode
+[2026-03-19 20:36:01] [DEBUG][Thread-19] [工具输出] Get Flash Pin failed
+[2026-03-19 20:36:01] [DEBUG][Thread-19] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:36:03] [DEBUG][Thread-19] [工具输出] PING:操作已超时。
+[2026-03-19 20:36:03] [DEBUG][Thread-19] [工具输出] [ping] try 1 times
+[2026-03-19 20:36:03] [DEBUG][Thread-19] [工具输出] PING: fail
+[2026-03-19 20:36:03] [DEBUG][Thread-19] [工具输出] Err: connection_start
+[2026-03-19 20:36:03] [DEBUG][Thread-19] [工具输出] Fail
+[2026-03-19 20:36:05] [DEBUG][Thread-19] [工具输出] End   Download
+[2026-03-19 20:36:06] [INFO][Thread-19] [进程退出] 返回码: 0
+[2026-03-19 20:36:06] [ERROR][Thread-19] [烧录失败] Err: connection_start
+[2026-03-19 20:36:06] [ERROR][Thread-19] ============================================================
+[2026-03-19 20:36:06] [INFO][Thread-19] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:36:06] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv
+[2026-03-19 20:36:14] [INFO][Thread-20] [开始烧录]
+[2026-03-19 20:36:14] [INFO][Thread-20] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:36:14] [DEBUG][Thread-20] [工具输出] Start   Download
+[2026-03-19 20:36:15] [DEBUG][Thread-20] [工具输出] Found port: COM13
+[2026-03-19 20:36:15] [DEBUG][Thread-20] [工具输出] Download Mode
+[2026-03-19 20:36:15] [DEBUG][Thread-20] [工具输出] Get Flash Pin failed
+[2026-03-19 20:36:15] [DEBUG][Thread-20] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:36:17] [DEBUG][Thread-20] [工具输出] PING:操作已超时。
+[2026-03-19 20:36:17] [DEBUG][Thread-20] [工具输出] [ping] try 1 times
+[2026-03-19 20:36:17] [DEBUG][Thread-20] [工具输出] PING: fail
+[2026-03-19 20:36:17] [DEBUG][Thread-20] [工具输出] Err: connection_start
+[2026-03-19 20:36:17] [DEBUG][Thread-20] [工具输出] Fail
+[2026-03-19 20:36:19] [DEBUG][Thread-20] [工具输出] End   Download
+[2026-03-19 20:36:19] [INFO][Thread-20] [进程退出] 返回码: 0
+[2026-03-19 20:36:19] [ERROR][Thread-20] [烧录失败] Err: connection_start
+[2026-03-19 20:36:19] [ERROR][Thread-20] ============================================================
+[2026-03-19 20:36:19] [INFO][Thread-20] ============== 第一次进入下载模式失败，正在重试==============
+[2026-03-19 20:36:20] [INFO][Thread-20] [开始烧录]
+[2026-03-19 20:36:20] [INFO][Thread-20] 执行命令: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\TOOLS\AmebaZII_PGTool_v1.2.47.exe -download
+[2026-03-19 20:36:20] [DEBUG][Thread-20] [工具输出] Start   Download
+[2026-03-19 20:36:20] [DEBUG][Thread-20] [工具输出] Found port: COM13
+[2026-03-19 20:36:20] [DEBUG][Thread-20] [工具输出] Download Mode
+[2026-03-19 20:36:20] [DEBUG][Thread-20] [工具输出] Get Flash Pin failed
+[2026-03-19 20:36:20] [DEBUG][Thread-20] [工具输出] Use flash pin users set: 1
+[2026-03-19 20:36:22] [DEBUG][Thread-20] [工具输出] PING:操作已超时。
+[2026-03-19 20:36:22] [DEBUG][Thread-20] [工具输出] [ping] try 1 times
+[2026-03-19 20:36:22] [DEBUG][Thread-20] [工具输出] PING: fail
+[2026-03-19 20:36:22] [DEBUG][Thread-20] [工具输出] Err: connection_start
+[2026-03-19 20:36:22] [DEBUG][Thread-20] [工具输出] Fail
+[2026-03-19 20:36:25] [DEBUG][Thread-20] [工具输出] End   Download
+[2026-03-19 20:36:25] [INFO][Thread-20] [进程退出] 返回码: 0
+[2026-03-19 20:36:25] [ERROR][Thread-20] [烧录失败] Err: connection_start
+[2026-03-19 20:36:25] [ERROR][Thread-20] ============================================================
+[2026-03-19 20:36:25] [INFO][Thread-20] ============== 重试烧录仍然失败 ==============
+[2026-03-19 20:36:25] [INFO][MainThread] 烧录记录已保存到CSV: E:\A-工作\A-软件一组开发工作\8720C烧录软件\STO-1013230_dev\LOG\CSV_LOG\zhengyutest\zhengyutest_FAIL.csv

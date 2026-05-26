@@ -1,0 +1,36 @@
+#Image File Path#
+None
+#Mode selection#
+0
+#Flash IO selection#
+0
+#Flash offset#
+0x00000000
+#Image File Length#
+None
+#Flash Erase Mode#
+None
+#Flash sector erase offset#
+None
+#Flash sector erase offset Length#
+None
+#Flash Pin#
+0
+#Baudrate#
+1000000
+#Hash Verify#
+1
+#Chip Erase#
+1
+#Keep System Data#
+0
+#Flash Status#
+0x00000000
+#Connect timeout#
+2
+#Interval#
+2
+#ultra Download Mode#
+0
+#Flash Check#
+1
